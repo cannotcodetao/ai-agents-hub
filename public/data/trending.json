@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:46:49.204Z",
+  "updatedAt": "2026-12-22T06:01:24.026Z",
   "source": "github-search-api",
   "strategy": "recently-created-updated-high-star-ai-repos",
   "total": 25,
@@ -12,7 +12,7 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 325834,
+      "stars": 326425,
       "starsToday": 0
     },
     {
@@ -23,29 +23,29 @@
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": 177093,
+      "stars": 177220,
       "starsToday": 0
     },
     {
       "rank": 3,
-      "name": "dify",
-      "fullName": "langgenius/dify",
-      "url": "https://github.com/langgenius/dify",
-      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 163427,
-      "starsToday": 0
-    },
-    {
-      "rank": 4,
       "name": "graphify",
       "fullName": "Graphify-Labs/graphify",
       "url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 163286,
+      "stars": 163685,
+      "starsToday": 0
+    },
+    {
+      "rank": 4,
+      "name": "dify",
+      "fullName": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 163500,
       "starsToday": 0
     },
     {
@@ -56,7 +56,7 @@
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 157404,
+      "stars": 157420,
       "starsToday": 0
     },
     {
@@ -67,7 +67,7 @@
       "description": "The agent engineering platform.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 151006,
+      "stars": 151065,
       "starsToday": 0
     },
     {
@@ -78,7 +78,7 @@
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 148717,
+      "stars": 148840,
       "starsToday": 0
     },
     {
@@ -89,7 +89,7 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 131754,
+      "stars": 132156,
       "starsToday": 0
     },
     {
@@ -100,7 +100,7 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": 128963,
+      "stars": 129383,
       "starsToday": 0
     },
     {
@@ -111,7 +111,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 127911,
+      "stars": 128156,
       "starsToday": 0
     },
     {
@@ -122,7 +122,7 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 125966,
+      "stars": 126124,
       "starsToday": 0
     },
     {
@@ -133,7 +133,7 @@
       "description": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 124008,
+      "stars": 124079,
       "starsToday": 0
     },
     {
@@ -144,18 +144,18 @@
       "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 123626,
+      "stars": 123768,
       "starsToday": 0
     },
     {
       "rank": 14,
-      "name": "open-design",
-      "fullName": "nexu-io/open-design",
-      "url": "https://github.com/nexu-io/open-design",
-      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": 112929,
+      "name": "Agent-Reach",
+      "fullName": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": 122790,
       "starsToday": 0
     },
     {
@@ -166,117 +166,117 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 112785,
+      "stars": 113091,
       "starsToday": 0
     },
     {
       "rank": 16,
+      "name": "open-design",
+      "fullName": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": 113055,
+      "starsToday": 0
+    },
+    {
+      "rank": 17,
       "name": "gemini-cli",
       "fullName": "google-gemini/gemini-cli",
       "url": "https://github.com/google-gemini/gemini-cli",
       "description": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 110151,
+      "stars": 110170,
       "starsToday": 0
     },
     {
-      "rank": 17,
+      "rank": 18,
       "name": "dsh-our-free-model",
       "fullName": "Ebony-Vinyl/dsh-our-free-model",
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
       "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 100320,
+      "stars": 100659,
       "starsToday": 0
     },
     {
-      "rank": 18,
+      "rank": 19,
       "name": "awesome-mcp-servers",
       "fullName": "punkpeye/awesome-mcp-servers",
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "description": "A collection of MCP servers.",
       "language": "",
       "languageColor": "#6e7681",
-      "stars": 99420,
+      "stars": 99464,
       "starsToday": 0
     },
     {
-      "rank": 19,
+      "rank": 20,
       "name": "worldmonitor",
       "fullName": "koala73/worldmonitor",
       "url": "https://github.com/koala73/worldmonitor",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": 95885,
+      "stars": 95973,
       "starsToday": 0
     },
     {
-      "rank": 20,
+      "rank": 21,
       "name": "OpenMontage",
       "fullName": "OpenMontageInc/OpenMontage",
       "url": "https://github.com/OpenMontageInc/OpenMontage",
       "description": "Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 90063,
+      "stars": 90282,
       "starsToday": 0
     },
     {
-      "rank": 21,
+      "rank": 22,
       "name": "career-ops",
       "fullName": "career-ops-hq/career-ops",
       "url": "https://github.com/career-ops-hq/career-ops",
       "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": 89725,
+      "stars": 89960,
       "starsToday": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "name": "crawl4ai",
       "fullName": "unclecode/crawl4ai",
       "url": "https://github.com/unclecode/crawl4ai",
       "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 89244,
+      "stars": 89279,
       "starsToday": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "name": "deer-flow",
       "fullName": "bytedance/deer-flow",
       "url": "https://github.com/bytedance/deer-flow",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 86658,
+      "stars": 86693,
       "starsToday": 0
     },
     {
-      "rank": 24,
+      "rank": 25,
       "name": "last30days-skill",
       "fullName": "mvanhorn/last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": 86235,
-      "starsToday": 0
-    },
-    {
-      "rank": 25,
-      "name": "MinerU",
-      "fullName": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": 85480,
+      "stars": 86576,
       "starsToday": 0
     }
   ]
